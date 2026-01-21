@@ -1,0 +1,7 @@
+{
+  "name": "Image Detector - Offline Forensic Image Analyzer",
+  "description": "A client-side only image authenticity detection system using traditional computer vision techniques to analyze noise patterns, compression artifacts, and color distribution.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
